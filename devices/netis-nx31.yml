@@ -1,0 +1,7 @@
+name: netis NX31
+vendor: netis
+target: mediatek
+subtarget: filogic
+arch: aarch64_cortex-a53
+profile: netis_nx31
+extra_packages: []
